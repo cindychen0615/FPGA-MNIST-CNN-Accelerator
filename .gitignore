@@ -1,0 +1,33 @@
+# Vivado generated outputs. Keep design sources, XDC, Tcl, MEM, and VH files.
+.Xil/
+*.cache/
+*.runs/
+*.gen/
+*.sim/
+*.hw/
+*.ip_user_files/
+xsim.dir/
+*.jou
+*.log
+*.wdb
+*.vcd
+*.dcp
+*.str
+
+# Keep prebuilt board files and training data out of this source release.
+*.bit
+*.hwh
+/data/
+*.pt
+*.pth
+mnist.npz
+
+# Local Python / Jupyter and OS files
+__pycache__/
+*.py[cod]
+.venv/
+.ipynb_checkpoints/
+.env
+.env.*
+.DS_Store
+Thumbs.db
